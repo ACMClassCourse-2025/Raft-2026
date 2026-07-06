@@ -1,12 +1,12 @@
-# Raft-2025
+# Raft-2026
 
 **注意：** 根据 MIT 课程要求，你的 Raft 代码仓库应为 **私有（PRIVATE）** 类型。
 
 ## Reference
 
-[MIT 6.5840 Lab 2](https://pdos.csail.mit.edu/6.824/labs/lab-raft1.html)
+[MIT 6.5840 Lab 2](http://nil.csail.mit.edu/6.5840/2023/labs/lab-raft.html)
 
-[MIT 6.5840 Lab 3](https://pdos.csail.mit.edu/6.824/labs/lab-kvraft1.html)
+[MIT 6.5840 Lab 3](http://nil.csail.mit.edu/6.5840/2023/labs/lab-kvraft.html)
 
 ## Introduction
 
