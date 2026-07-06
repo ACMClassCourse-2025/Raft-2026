@@ -87,58 +87,17 @@ For each lab, we will run the test for  $400$ times. Let $S$ be the total score 
 	</thead>
 	<tbody>
 		<tr>
-			<td colspan="1" rowspan="5" style="text-align:center">1</td>
-			<td style="text-align:center">6/25</td>
-			<td colspan="1" rowspan="3">
+			<td colspan="1" rowspan="7" style="text-align:center">1</td>
+			<td style="text-align:center">7/6</td>
+			<td colspan="1" rowspan="5">
 			<div>1. Learn Golang</div>
 			<div>2. Read extended Raft paper</div>
+			<div>3. Try to pass Lab 2A</div>
+			<div>4. Try to pass Lab 2B</div>
 			</td>
 		</tr>
 		<tr>
-			<td style="text-align:center">6/26</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">6/27</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">6/28</td>
-			<td colspan="1" rowspan="2" style="text-align:center">Break</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">6/29</td>
-		</tr>
-		<tr>
-			<td colspan="1" rowspan="7" style="text-align:center">2</td>
-			<td style="text-align:center">6/30</td>
-			<td colspan="1" rowspan="5">1. pass Lab 2A<br />
-			2. pass Lab 2B<br />
-            3. try to pass Lab 2C</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">7/1</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">7/2</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">7/3</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">7/4</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">7/5</td>
-			<td colspan="1" rowspan="2" style="text-align:center">Break</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">7/6</td>
-		</tr>
-		<tr>
-			<td colspan="1" rowspan="7" style="text-align:center">3</td>
 			<td style="text-align:center">7/7</td>
-			<td colspan="1" rowspan="5">1. pass Lab 2C<br />
-			2. learn something about consistency<br />
-			3. try Lab 3A</td>
 		</tr>
 		<tr>
 			<td style="text-align:center">7/8</td>
@@ -151,19 +110,23 @@ For each lab, we will run the test for  $400$ times. Let $S$ be the total score 
 		</tr>
 		<tr>
 			<td style="text-align:center">7/11</td>
-		</tr>
-		<tr>
-			<td style="text-align:center">7/12</td>
 			<td colspan="1" rowspan="2" style="text-align:center">Break</td>
 		</tr>
 		<tr>
-			<td style="text-align:center">7/13</td>
+			<td style="text-align:center">7/12</td>
 		</tr>
 		<tr>
-			<td colspan="1" rowspan="5" style="text-align:center">4</td>
+			<td colspan="1" rowspan="7" style="text-align:center">2</td>
+			<td style="text-align:center">7/13</td>
+			<td colspan="1" rowspan="4">
+			<div>1. Pass Lab 2A</div>
+			<div>2. Pass Lab 2B</div>
+			<div>3. Try to pass Lab 2C</div>
+			<div>4. Learn Linearizability</div>
+			</td>
+		</tr>
+		<tr>
 			<td style="text-align:center">7/14</td>
-			<td colspan="1" rowspan="4">1. pass Lab 3A<br />
-			2. try Lab 2D &amp; 3B (bonus)</td>
 		</tr>
 		<tr>
 			<td style="text-align:center">7/15</td>
@@ -173,10 +136,43 @@ For each lab, we will run the test for  $400$ times. Let $S$ be the total score 
 		</tr>
 		<tr>
 			<td style="text-align:center">7/17</td>
+			<td style="text-align:center">Code Review</td>
 		</tr>
 		<tr>
 			<td style="text-align:center">7/18</td>
+			<td colspan="1" rowspan="2" style="text-align:center">Break</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">7/19</td>
+		</tr>
+		<tr>
+			<td colspan="1" rowspan="7" style="text-align:center">3</td>
+			<td style="text-align:center">7/20</td>
+			<td colspan="1" rowspan="4">
+			<div>1. Pass Lab 2C</div>
+			<div>2. Pass Lab 3A</div>
+			<div>3. Try Lab 2D &amp; 3B (bonus)</div>
+			</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">7/21</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">7/22</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">7/23</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">7/24</td>
 			<td style="text-align:center">Code Review</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">7/25</td>
+			<td colspan="1" rowspan="2" style="text-align:center">Break</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">7/26</td>
 		</tr>
 	</tbody>
 </table>
